@@ -1,0 +1,27 @@
+# Local Configuration (copy this file to CLAUDE.local.md)
+
+CLAUDE.local.md is gitignored. Customize for your local environment.
+Do not commit this file.
+
+## SQL Server Instances
+
+| Role    | Instance              | Notes                     |
+|---------|-----------------------|---------------------------|
+| Dev     | localhost\SQLDEV      | local dev instance        |
+| Test    | test-server\SQLTEST   | shared test environment   |
+| Staging | staging-sql\SQLSTAGE  | pre-prod, DBA access only |
+
+## PowerShell Environment
+
+- PS Version: `$PSVersionTable.PSVersion` (must be 7.x)
+- dbatools: `(Get-Module dbatools -ListAvailable).Version` (must be 2.1.0+)
+
+## Authentication
+
+- Use Windows Authentication where possible
+- Store SQL credentials in Windows Credential Manager, not plaintext
+- `Get-Credential` for one-off interactive use
+
+## Notes
+
+Add local notes, shortcuts, or environment quirks here.

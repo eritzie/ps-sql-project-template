@@ -1,0 +1,25 @@
+# Local Claude configuration — never commit
+CLAUDE.local.md
+
+# PowerShell
+*.zip
+Thumbs.db
+
+# SQL Server
+*.bak
+*.mdf
+*.ldf
+
+# Visual Studio / SSDT
+bin/
+obj/
+.vs/
+*.user
+*.suo
+*.vspx
+
+# dacpac output
+publish/
+
+# Editor
+.vscode/settings.json
